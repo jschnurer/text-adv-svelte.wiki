@@ -1,1 +1,3 @@
-Welcome to the text-adv-svelte wiki!
+Welcome to the Adventure wiki.
+
+[[View a walkthrough for the game here.|Adventure-Walkthrough]]
